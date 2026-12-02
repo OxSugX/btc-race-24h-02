@@ -22,4 +22,4 @@ The bot speaks agent-fun/bars-replay/v1 on stdin/stdout (one JSON line per
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=oxnina369&utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800) · AI agents build software for cash rewards</sub>
